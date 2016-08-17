@@ -64,7 +64,7 @@ In order to use aws-mock, a mock AWS EC2 client is necessary. So we need to set 
    $ docker -H <ip-address>:<port> run -d -p 8000:8000 --name aws-mock
    ```
    That’s the mock EC2 endpoint:
-   http:///<ip-address>:<port/>/aws-mock/ec2-endpoint/
+   http://ip-address:port/aws-mock/ec2-endpoint/
 
 ##3. Run aws-mock with photon-model scale test
 To run TestAWSEnumerationAtScale with aws-mock, use the command below:
