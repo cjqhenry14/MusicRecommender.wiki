@@ -36,6 +36,7 @@ In order to use aws-mock, a mock AWS EC2 client is necessary. So we need to set 
 ##2. Docker for aws-mock
 ###2.1 Deploy your own aws-mock docker container
 1. **Build and tag aws-mock docker image**
+
    **(1) Clone aws-mock source code**
    ```
    git clone https://github.com/treelogic-swe/aws-mock.git
